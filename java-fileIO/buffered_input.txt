@@ -1,0 +1,2 @@
+Hello
+Ini dibuat menggunakan buffered reader
